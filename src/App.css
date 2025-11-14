@@ -1,38 +1,106 @@
+/* --- Загальні стилі --- */
 .App {
+  text-align: left;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  color: #333;
   text-align: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.separator {
+  border: 0;
+  border-top: 2px solid #007bff;
+  margin: 40px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* --- Стилі для Завдання 1 (з Лаб. №4) --- */
+
+/* Стиль, який буде застосовано до 5-го елемента при кліку */
+.toggled-style-1 {
+  background-color: #007bff; /* Синій фон */
+  color: white; /* Білий текст */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Стиль, який буде застосовано до 6-го елемента при кліку */
+.toggled-style-2 {
+  background-color: #28a745; /* Зелений фон */
+  color: white; /* Білий текст */
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.button-container {
+  margin-top: 15px;
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  gap: 10px;
+}
+
+.button-container button {
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.button-container button:hover {
+  background-color: #e0e0e0;
+}
+
+
+/* --- Стилі для Завдання 2 (Галерея) --- */
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 20px; /* Відстань між картками */
+  margin-top: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.goods-card {
+  width: 200px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  background-color: #fff;
+  transition: transform 0.2s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.goods-card:hover {
+  transform: translateY(-5px);
+}
+
+.goods-image {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.goods-card h3 {
+  margin: 10px 0;
+  color: #007bff;
+}
+
+.goods-card p {
+  margin: 0;
+  font-weight: bold;
+  color: #333;
 }
